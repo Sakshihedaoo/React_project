@@ -30,13 +30,13 @@
 // export default Conditional;
 
 
-// function Conditional(){
-//     const isAdmin = true;
-//     return(
-//         <div>
-//             {isAdmin && <h1>Welcome Admin</h1>}
-//         </div>
-//     );
-// }
+function Conditional(){
+    const isAdmin = true;
+    return(
+        <div>
+            {isAdmin && <h1>Welcome Admin</h1>}
+        </div>
+    );
+}
 
-// export default Conditional;
+export default Conditional;
