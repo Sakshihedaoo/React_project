@@ -2,7 +2,7 @@
 
 import EmployeeList from "./component/EmployeeList";
 
-
+import Forms from "./component/Forms";
 
 //   const name = "Sakshi";
 //   const age = 25;
@@ -122,7 +122,7 @@ import EmployeeList from "./component/EmployeeList";
 function App() {
   return(
     <div>
-      <EmployeeList/>
+      <Forms/>
     </div>
   )
 }
