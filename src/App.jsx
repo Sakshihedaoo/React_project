@@ -3,6 +3,12 @@
 import EmployeeList from "./component/EmployeeList";
 
 import Forms from "./component/Forms";
+import Effect from "./component/Effect";
+import UseRef from "./component/Useref";
+import Reducer from "./component/Reducer";
+
+
+
 
 //   const name = "Sakshi";
 //   const age = 25;
@@ -120,9 +126,9 @@ import Forms from "./component/Forms";
 
 
 function App() {
-  return(
+  return (
     <div>
-      <Forms/>
+      <Reducer/>
     </div>
   )
 }
