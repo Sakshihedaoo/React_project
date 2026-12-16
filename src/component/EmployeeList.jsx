@@ -18,3 +18,52 @@ function EmployeeList(){
 }
 
 export default EmployeeList;
+
+
+
+
+// import { Button } from "@mui/material";
+// import { useState } from "react";
+// import axios from "axios";
+
+// function EmployeeList() {
+
+//     const [employees, setEmployees] = useState([]);
+//     const [error, setError] = useState("");
+
+//     const fetchEmployees = async () => {
+
+//         try {
+//             setError("");
+
+//             const response = await axios.get(
+//                 "/api/employees"
+//             );
+
+//             setEmployees(response.data);
+
+//         } catch (err) {
+
+//             setError(
+//                 err.response?.data?.message ||
+//                 "Unable to fetch employees"
+//             );
+//         }
+//     };
+
+//     return (
+//         <div>
+//             <Button onClick={fetchEmployees} variant="contained">
+//                 Load Employees
+//             </Button>
+
+//             {error && <p>{error}</p>}
+
+//             {employees.map(emp => (
+//                 <p key={emp.id}>{emp.name}</p>
+//             ))}
+//         </div>
+//     );
+// }
+
+// export default EmployeeList;

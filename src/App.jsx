@@ -6,6 +6,9 @@ import Forms from "./component/Forms";
 import Effect from "./component/Effect";
 import UseRef from "./component/Useref";
 import Reducer from "./component/Reducer";
+import Loading from "./component/Loading";
+import EmployeeSearch from "./component/EmployeeSearch";
+import EmployeePagination from "./component/EmployeePagination";
 
 
 
@@ -128,7 +131,7 @@ import Reducer from "./component/Reducer";
 function App() {
   return (
     <div>
-      <Reducer/>
+      <EmployeePagination/>
     </div>
   )
 }
